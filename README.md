@@ -7,7 +7,7 @@ Laravel приложение с Docker конфигурацией.
 
 ```bash
 # Клонируйте
-git clone https://github.com/artur-9/-.git
+git clone https://github.com/artur-9/Convertator-valuta
 cd -
 
 # Скопируйте .env
