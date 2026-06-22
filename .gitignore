@@ -1,0 +1,35 @@
+# Laravel
+.env
+.env.local
+.env.*.local
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+vendor/
+
+# Storage
+storage/*.key
+public/storage
+
+# Docker
+docker/mysql/*.sql
+!docker/mysql/.gitkeep
+
+# Logs
+*.log
